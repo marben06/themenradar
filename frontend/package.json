@@ -16,7 +16,7 @@
 	"devDependencies": {
 		"@inlang/paraglide-js": "^2.15.0",
 		"@sveltejs/adapter-static": "^0.0.17",
-		"@sveltejs/kit": "^2.65.1",
+		"@sveltejs/kit": "^2.69.1",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
 		"@testing-library/jest-dom": "^6.9.1",
 		"@testing-library/svelte": "^5.3.1",
